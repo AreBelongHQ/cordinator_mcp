@@ -1,0 +1,30 @@
+name: Request a PR
+description: Invite a contributor or coding agent to implement a scoped change.
+title: "[PR wanted] "
+body:
+  - type: dropdown
+    id: target
+    attributes:
+      label: Where the implementation PR belongs
+      options: [roster, unrealMOBAkit, superNet, unrealClient, unrealServer, cordinator_mcp, Multiple repositories]
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Implement this change
+      description: Include the expected output, relevant files or branch, and the boundaries of the request.
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: How the PR will be accepted
+      description: Specify tests or observations. Include an edge case when appropriate.
+    validations:
+      required: true
+  - type: textarea
+    id: deps
+    attributes:
+      label: Dependencies and downstream PRs
+      description: List prerequisite changes, pin updates or an existing owner. Link any related issue.

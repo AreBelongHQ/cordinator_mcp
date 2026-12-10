@@ -1,0 +1,30 @@
+name: Work request
+description: Propose a feature, bug fix or investigation and agree on the outcome.
+title: "[Work] "
+body:
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target repository
+      options: [roster, unrealMOBAkit, superNet, unrealClient, unrealServer, cordinator_mcp, Multiple repositories, Help me choose]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Current behavior or need
+      description: Describe what the player, operator or contributor experiences. Include reproduction steps for bugs.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome and acceptance checks
+      description: Give a concrete result a reviewer could verify.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Scope and related work
+      description: Link related issues or PRs and identify any access or dependency needed.
