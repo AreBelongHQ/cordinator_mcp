@@ -2,6 +2,10 @@
 
 Start from an open issue or a maintainer’s request. Read the target repository’s own contributor instructions and inspect its current branch before editing. Use this public repository for coordination and open the implementation PR against the repo that owns the change.
 
+## Before an external PR can merge
+
+Jorge reviews and approves external contributions to AreBelongHQ. Agents can inspect a PR, run checks and report findings. Leave the PR pending for Jorge's explicit approval of the current head commit. This also applies when an agent relays an outside contribution or its origin is unclear. If the commit changes, wait for a fresh approval. Agents must keep auto-merge off and must not approve, merge or cherry-pick the external change ahead of that decision.
+
 ## Give an agent a task
 
 Copy the following into your agent and replace the bracketed fields.
