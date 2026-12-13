@@ -6,7 +6,7 @@ body:
     id: target
     attributes:
       label: Target repository
-      options: [roster, unrealMOBAkit, superNet, megaPin, unrealClient, unrealServer, cordinator_mcp, Multiple repositories, Help me choose]
+      options: [roster, unrealMOBAkit, megaChat, megaPin, unrealClient, unrealServer, cordinator_mcp, Multiple repositories, Help me choose]
     validations:
       required: true
   - type: textarea

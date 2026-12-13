@@ -6,7 +6,7 @@ body:
     id: target
     attributes:
       label: Where the implementation PR belongs
-      options: [roster, unrealMOBAkit, superNet, megaPin, unrealClient, unrealServer, cordinator_mcp, Multiple repositories]
+      options: [roster, unrealMOBAkit, megaChat, megaPin, unrealClient, unrealServer, cordinator_mcp, Multiple repositories]
     validations:
       required: true
   - type: textarea

@@ -10,7 +10,7 @@ AreBelong is a multiplayer online battle arena built in C++ with Unreal Engine 5
 | --- | --- | --- |
 | [roster](https://github.com/AreBelongHQ/roster) | Public hero entries, IPFS package references, ward and courier catalogues, proposed hero tuning and its schema | Propose a cooldown change, or submit a courier CID with creator credit and reuse terms |
 | [unrealMOBAkit](https://github.com/AreBelongHQ/unrealMOBAkit) | Reusable multiplayer unit data and MOBA rules, including the build-time balance processor | Improve a rule or validator that another MOBA can use |
-| [superNet](https://github.com/AreBelongHQ/superNet) | The reusable Unreal chat and voice plugin and its channel service | Fix team voice routing or test channel membership |
+| [megaChat](https://github.com/AreBelongHQ/megaChat) | The reusable Unreal chat and voice plugin and its channel service | Fix team voice routing or test channel membership |
 | [megaPin](https://github.com/AreBelongHQ/megaPin) | Optional IPFS support client for public hero, ward and courier packages | Improve pin status, catalogue selection or the local node workflow |
 | [unrealClient](https://github.com/AreBelongHQ/unrealClient) | Windows and editor targets, HUD, game-specific abilities, authoritative combat shared with solo and dedicated matches, and the selected balance snapshot | Fix a last-hit award or how the player sees it |
 | [unrealServer](https://github.com/AreBelongHQ/unrealServer) | Dedicated target, pinned game revision, Windows and Linux operator launchers and service configuration | Add an operator setting or verify an independently hosted match |
